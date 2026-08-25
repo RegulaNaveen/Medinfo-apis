@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HooBank - Modern UI/UX website using React.js & Tailwind CSS
 
 ![HooBank](https://i.ibb.co/BK1Hn0x/Screenshot-2022-08-08-at-4-05-48-PM.png)
@@ -10,3 +11,7 @@
 ✅ A special YOUTUBE discount code is automatically applied!
 
 📙 Get the Ultimate Frontend & Backend Development Roadmaps, a Complete JavaScript Cheatsheet, Portfolio Tips, and more - https://www.jsmastery.pro/links
+=======
+# Medinfo-apis
+This is a sample backend projcet to understand 
+>>>>>>> 82a68a39ae915cec3b740afba1b797408f5c6792
